@@ -78,60 +78,18 @@
   </nav>
 
   <!-- ═══════════════════ HERO ═══════════════════ -->
-  <section class="min-h-screen flex items-center pt-16">
-    <div class="max-w-5xl mx-auto px-6 py-24 md:py-32 w-full">
-      <div class="grid md:grid-cols-5 gap-12 md:gap-16 items-center animate-fade-in">
-
-        <!-- Text content -->
-        <div class="md:col-span-3 space-y-8">
-
-          <!-- Status badge -->
-          <div class="flex items-center gap-2.5">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-dot"></span>
-            <span class="text-xs font-mono text-gray-500 uppercase tracking-widest">Igor Pereira Lobo</span>
-          </div>
-
-          <!-- Headline -->
-          <h1
-            class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-gray-100 leading-[1.1] tracking-tight">
-            Full Stack<br />
-            <span class="text-indigo-400">AI Engineering</span>
-          </h1>
-
-          <!-- Sub-headline -->
-          <p class="text-lg md:text-xl text-gray-500 max-w-xl leading-relaxed font-light">
-            Desenvolvo sistemas em produção para a CGE-GO na G4F e construo aplicações que integram IA a fluxos reais de trabalho.
-          </p>
-
-          <!-- CTA -->
-          <div class="flex flex-wrap items-center gap-6 pt-4">
-            <a href="#projetos"
-              class="group inline-flex items-center gap-2 text-sm text-gray-300 border border-white/10 px-6 py-3 rounded-full hover:border-white/25 hover:text-white transition-all duration-300">
-              Ver projetos
-              <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" fill="none"
-                stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M7 17L17 7M17 7H7M17 7v10" />
-              </svg>
-            </a>
-            <a href="#contato" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-200">
-              Fale comigo →
-            </a>
-          </div>
+  <section class="intro" aria-labelledby="intro-name">
+    <div class="intro-inner">
+      <div class="intro-copy">
+        <p class="intro-role">Desenvolvedor Full Stack <span> / </span> AI Engineering</p>
+        <h1 id="intro-name">Igor <em>Pereira Lobo</em></h1>
+        <p class="intro-description">Desenvolvo sistemas em produção para a CGE-GO na G4F e construo aplicações que integram IA a fluxos reais de trabalho.</p>
+        <div class="intro-actions">
+          <a class="primary-link" href="#projetos">Ver projetos</a>
+          <a href="#contato">Fale comigo</a>
         </div>
-
-        <!-- Profile photo -->
-        <div class="md:col-span-2 flex justify-center md:justify-end">
-          <div class="relative">
-            <div class="w-48 h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full overflow-hidden ring-1 ring-white/10">
-              <img src="assets/minhafotoeu.png" alt="Igor Pereira Lobo"
-                class="w-full h-full object-cover profile-photo" />
-            </div>
-            <!-- Subtle glow -->
-            <div class="absolute -inset-4 bg-accent/5 rounded-full blur-2xl -z-10"></div>
-          </div>
-        </div>
-
       </div>
+      <div class="portrait"><img src="assets/minhafotoeu.png" alt="Igor Pereira Lobo" fetchpriority="high" /></div>
     </div>
   </section>
 
@@ -139,7 +97,7 @@
   <section id="sobre" class="py-24 md:py-32 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 reveal">
 
-      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">01 — Sobre</p>
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">Sobre</p>
 
       <div class="grid md:grid-cols-5 gap-12 md:gap-16">
         <div class="md:col-span-3 space-y-6">
@@ -183,7 +141,7 @@
   <section id="experiencia" class="py-24 md:py-32 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 reveal">
 
-      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">02 — Experiência</p>
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">Experiência</p>
 
       <div class="space-y-0">
 
@@ -267,11 +225,11 @@
         <article class="group py-10 border-b border-white/5 first:pt-0">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">AppNutricao / NutriVision</h3>
               <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">TCC de Ciência da Computação</p>
               <p class="text-xs font-mono text-gray-400 leading-relaxed">Python · FastAPI · YOLOv8n · Gemini · React Native</p>
             </div>
             <div class="md:col-span-3 space-y-4">
-              <h3 class="text-xl font-medium text-gray-100">AppNutricao / NutriVision</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Aplicativo que desenvolvi em equipe no TCC para facilitar o registro de refeições por foto.
               </p>
@@ -295,11 +253,11 @@
         <article class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">Geppetto — Orquestração de agentes de IA</h3>
               <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Projeto com beta testers</p>
               <p class="text-xs font-mono text-gray-400 leading-relaxed">Agentes de IA · Codex · CLI</p>
             </div>
             <div class="md:col-span-3 space-y-4">
-              <h3 class="text-xl font-medium text-gray-100">Geppetto — Orquestração de agentes de IA</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Aplicativo desktop para macOS e Windows que desenvolvi com Guilherme Fortuna para distribuir
                 tarefas de desenvolvimento entre agentes de IA e acompanhar sua execução.
@@ -326,6 +284,8 @@
         <article class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">IRIS —
+                Gestão de Riscos e Compliance</h3>
               <div class="flex items-center gap-2 mb-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
                 <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Em produção</p>
@@ -333,8 +293,6 @@
               <p class="text-xs font-mono text-gray-600 mt-2">Angular · Laravel · PostgreSQL</p>
             </div>
             <div class="md:col-span-3 space-y-4">
-              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">IRIS —
-                Gestão de Riscos e Compliance</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Sistema da CGE-GO para identificar, analisar e acompanhar riscos nos órgãos estaduais.
               </p>
@@ -349,6 +307,8 @@
         <article class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">PCM —
+                Programa de Compliance Público</h3>
               <div class="flex items-center gap-2 mb-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span>
                 <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Em desenvolvimento</p>
@@ -356,8 +316,6 @@
               <p class="text-xs font-mono text-gray-600 mt-2">Laravel · MVC · PostgreSQL</p>
             </div>
             <div class="md:col-span-3 space-y-4">
-              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">PCM —
-                Programa de Compliance Público</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Sistema para organizar a execução das atividades do Programa de Compliance Público nos municípios
                 e acompanhar suas entregas.
@@ -373,6 +331,8 @@
         <article class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">SISPAC
+                — Correição do Estado de Goiás</h3>
               <div class="flex items-center gap-2 mb-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
                 <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Em produção</p>
@@ -380,8 +340,6 @@
               <p class="text-xs font-mono text-gray-600 mt-2">Angular · Laravel · PostgreSQL</p>
             </div>
             <div class="md:col-span-3 space-y-4">
-              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">SISPAC
-                — Correição do Estado de Goiás</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Sistema em produção que apoia as rotinas de correição e a tramitação de processos disciplinares
                 no Estado de Goiás.
@@ -401,7 +359,7 @@
   <section id="stack" class="py-24 md:py-32 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 reveal">
 
-      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">04 — Stack</p>
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">Stack</p>
 
       <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 mb-16">Ferramentas & Tecnologias</h2>
 
@@ -464,7 +422,7 @@
   <section id="contato" class="py-24 md:py-32 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 reveal">
 
-      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">05 — Contato</p>
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">Contato</p>
 
       <div class="max-w-xl space-y-8">
         <h2 class="text-3xl md:text-4xl font-semibold text-gray-100 leading-snug">

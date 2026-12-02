@@ -88,25 +88,41 @@ document.querySelectorAll('.mobile-link').forEach(link => {
   });
 });
 
-// Scroll reveal
-const revealElements = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1 });
+const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
+const portrait = document.querySelector('.portrait');
+const intro = document.querySelector('.intro');
+let portraitFrame;
 
-revealElements.forEach(el => observer.observe(el));
+function updatePortrait() {
+  portraitFrame = undefined;
+  if (!motion.matches || window.scrollY > intro.offsetHeight) return;
 
-// Navbar scroll effect
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  const currentScroll = window.pageYOffset;
-  if (currentScroll > 80) {
-    navbar.classList.add('bg-surface-0/95');
-  } else {
-    navbar.classList.remove('bg-surface-0/95');
+  const offset = Math.min(window.scrollY * 0.12, 44);
+  portrait.style.setProperty('--portrait-offset', offset + 'px');
+}
+
+function queuePortraitUpdate() {
+  if (motion.matches && portraitFrame === undefined) {
+    portraitFrame = requestAnimationFrame(updatePortrait);
   }
-});
+}
+
+window.addEventListener('scroll', queuePortraitUpdate, { passive: true });
+motion.addEventListener('change', queuePortraitUpdate);
+queuePortraitUpdate();
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      if (motion.matches) {
+        entry.target.classList.add('reveal-in');
+      }
+      observer.unobserve(entry.target);
+    }
+  }, { rootMargin: '0px 0px -24px 0px' });
+
+  document.querySelectorAll('.reveal:not(#projetos .reveal), #projetos article').forEach((element) => {
+    observer.observe(element);
+  });
+}
