@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Igor Pereira Lobo — Full-Stack Developer | AI Engineering</title>
+  <meta name="description"
+    content="Portfolio of Igor Pereira Lobo, a full-stack developer at G4F working on public-sector software and AI engineering projects including NutriVision and Geppetto." />
+  <meta name="author" content="Igor Pereira Lobo" />
+  <link rel="canonical" href="https://igorplobo15.github.io/en/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://igorplobo15.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://igorplobo15.github.io/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://igorplobo15.github.io/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.svg" />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../scripts/portfolio.js" defer></script>
+
+  <link rel="stylesheet" href="../css/portfolio.css" />
+</head>
+
+<body class="bg-surface-0 text-gray-300 font-sans selection:bg-accent/20 selection:text-white">
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav id="navbar"
+    class="fixed top-0 left-0 right-0 z-50 nav-blur bg-surface-0/80 border-b border-white/5 transition-all duration-300">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-mono text-sm text-white tracking-tight">igor.lobo</a>
+
+      <!-- Desktop links -->
+      <ul class="hidden md:flex items-center gap-8 text-sm text-gray-500">
+        <li><a href="#sobre" class="hover:text-gray-200 transition-colors duration-200">About</a></li>
+        <li><a href="#experiencia" class="hover:text-gray-200 transition-colors duration-200">Experience</a></li>
+        <li><a href="#projetos" class="hover:text-gray-200 transition-colors duration-200">Projects</a></li>
+        <li><a href="#stack" class="hover:text-gray-200 transition-colors duration-200">Tools</a></li>
+        <li><a href="#contato" class="hover:text-gray-200 transition-colors duration-200">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 text-xs font-mono text-gray-400" aria-label="Language">
+          <a href="../?lang=pt" hreflang="pt-BR" lang="pt-BR" data-language="pt-BR" aria-label="Português"
+            class="hover:text-white">PT</a>
+          <span lang="en" aria-current="page" class="text-white">EN</span>
+        </div>
+
+      <!-- Mobile hamburger -->
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 group" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="block w-5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
+        <span class="block w-5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
+        <span class="block w-3.5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
+      </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden border-t border-white/5">
+      <div class="max-w-5xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm text-gray-400">
+        <a href="#sobre" class="hover:text-white transition-colors mobile-link">About</a>
+        <a href="#experiencia" class="hover:text-white transition-colors mobile-link">Experience</a>
+        <a href="#projetos" class="hover:text-white transition-colors mobile-link">Projects</a>
+        <a href="#stack" class="hover:text-white transition-colors mobile-link">Tools</a>
+        <a href="#contato" class="hover:text-white transition-colors mobile-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="min-h-screen flex items-center pt-16">
+    <div class="max-w-5xl mx-auto px-6 py-24 md:py-32 w-full">
+      <div class="grid md:grid-cols-5 gap-12 md:gap-16 items-center animate-fade-in">
+
+        <!-- Text content -->
+        <div class="md:col-span-3 space-y-8">
+
+          <!-- Status badge -->
+          <div class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-dot"></span>
+            <span class="text-xs font-mono text-gray-500 uppercase tracking-widest">Igor Pereira Lobo</span>
+          </div>
+
+          <!-- Headline -->
+          <h1
+            class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-gray-100 leading-[1.1] tracking-tight">
+            Full-Stack Developer<br />
+            <span class="text-indigo-400">AI Engineering</span>
+          </h1>
+
+          <!-- Sub-headline -->
+          <p class="text-lg md:text-xl text-gray-500 max-w-xl leading-relaxed font-light">
+            I build production systems for the Goiás State Comptroller General’s Office at G4F and develop applications that bring AI into real workflows.
+          </p>
+
+          <!-- CTA -->
+          <div class="flex flex-wrap items-center gap-6 pt-4">
+            <a href="#projetos"
+              class="group inline-flex items-center gap-2 text-sm text-gray-300 border border-white/10 px-6 py-3 rounded-full hover:border-white/25 hover:text-white transition-all duration-300">
+              View projects
+              <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" fill="none"
+                stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+            <a href="#contato" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-200">
+              Get in touch →
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile photo -->
+        <div class="md:col-span-2 flex justify-center md:justify-end">
+          <div class="relative">
+            <div class="w-48 h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full overflow-hidden ring-1 ring-white/10">
+              <img src="../assets/minhafotoeu.png" alt="Igor Pereira Lobo"
+                class="w-full h-full object-cover profile-photo" />
+            </div>
+            <!-- Subtle glow -->
+            <div class="absolute -inset-4 bg-accent/5 rounded-full blur-2xl -z-10"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SOBRE ═══════════════════ -->
+  <section id="sobre" class="py-24 md:py-32 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-6 reveal">
+
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">01 — About</p>
+
+      <div class="grid md:grid-cols-5 gap-12 md:gap-16">
+        <div class="md:col-span-3 space-y-6">
+          <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 leading-snug">
+            From software engineering to applied AI
+          </h2>
+          <p class="text-gray-400 leading-relaxed">
+            I hold a degree in <span class="text-gray-200">Computer Science from Universidade Paulista</span>
+            and work as a <span class="text-gray-200">full-stack developer at G4F</span>. I help maintain and improve systems such as IRIS, SISPAC, and PCM for the Goiás State Comptroller General’s Office (CGE-GO). My work spans requirements, user interfaces, APIs, and databases.
+          </p>
+          <p class="text-gray-400 leading-relaxed">
+            My focus on <span class="text-gray-200">AI Engineering</span> builds on that experience with production software. In Geppetto, I worked on agent integration and task delegation. In NutriVision, my team combined a food detection model with Gemini to help people log meals.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 space-y-6">
+          <div>
+            <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-2">Location</p>
+            <p class="text-gray-300 text-sm">Goiânia, Goiás, Brazil</p>
+          </div>
+          <div>
+            <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-2">Education</p>
+            <p class="text-gray-300 text-sm">Computer Science — UNIP</p>
+            <p class="text-gray-500 text-xs mt-1">Completed · Aug 2022 – Jun 2026</p>
+          </div>
+          <div>
+            <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-2">Languages</p>
+            <p class="text-gray-300 text-sm">Portuguese — Native</p>
+            <p class="text-gray-300 text-sm">English — Intermediate</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERIÊNCIA ═══════════════════ -->
+  <section id="experiencia" class="py-24 md:py-32 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-6 reveal">
+
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">02 — Experience</p>
+
+      <div class="space-y-0">
+
+        <!-- G4F, current role -->
+        <div class="group py-10 border-b border-white/5 first:pt-0">
+          <div class="grid md:grid-cols-5 gap-4 md:gap-8">
+            <div class="md:col-span-2">
+              <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Aug 2026 — Present</p>
+              <p class="text-sm text-gray-500 mt-1">G4F · Goiânia, GO · Hybrid</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-lg font-medium text-gray-100 group-hover:text-white transition-colors duration-200">
+                Full-Stack Developer</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Contribute to technical and architectural decisions for critical production systems, resolve complex issues, and support live applications.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I gather requirements, structure modules, and implement features across IRIS, SISPAC, and PCM. On PCM, I also make technology choices, create engineering tasks, and mentor developers on the team.
+              </p>
+              <p class="text-xs font-mono text-gray-600 mt-3">Angular · TypeScript · Laravel · PHP · PostgreSQL ·
+                Tailwind CSS · Scrum · Jira</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- G4F, previous role -->
+        <div class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-4 md:gap-8">
+            <div class="md:col-span-2">
+              <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Feb 2025 — Jul 2026</p>
+              <p class="text-sm text-gray-500 mt-1">G4F · Goiânia, GO · On-site</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-lg font-medium text-gray-100 group-hover:text-white transition-colors duration-200">
+                Full-Stack Developer</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Built and maintained web applications for state agencies. I contributed to IRIS, a risk and compliance platform used by multiple government agencies, and maintained and improved SISPAC, the state’s disciplinary case management system.
+              </p>
+              <p class="text-xs font-mono text-gray-600 mt-3">Angular · TypeScript · Laravel · PHP · PostgreSQL ·
+                Tailwind CSS · Scrum · Jira</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CGE-GO -->
+        <div class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-4 md:gap-8">
+            <div class="md:col-span-2">
+              <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">Mar 2024 — Feb 2025</p>
+              <p class="text-sm text-gray-500 mt-1">CGE-GO · Goiânia, GO</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-lg font-medium text-gray-100 group-hover:text-white transition-colors duration-200">
+                Full-Stack Development Intern</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Built and maintained front-end and back-end features, public websites, and internal applications for the Goiás State Comptroller General’s Office.
+              </p>
+              <p class="text-xs font-mono text-gray-600 mt-3">HTML · CSS · Bootstrap · JavaScript · PHP · Laravel ·
+                Angular · WordPress · Joomla</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJETOS ═══════════════════ -->
+  <section id="projetos" class="py-24 md:py-32 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-6 reveal">
+
+      <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 mb-12">Projects</h2>
+
+      <div class="space-y-0">
+
+        <!-- NutriVision -->
+        <article class="group py-10 border-b border-white/5 first:pt-0">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2 space-y-4">
+              <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Computer Science Capstone</p>
+              <p class="text-xs font-mono text-gray-400 leading-relaxed">Python · FastAPI · YOLOv8n · Gemini · React Native</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">AppNutricao / NutriVision</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A mobile app my team and I built for our capstone to make it easier to log meals from photos.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I integrated a YOLOv8n detector fine-tuned on 14 food classes and built the flow from photo capture to reviewing the detected items. Gemini uses the photo and confirmed list to estimate calories and macronutrients, which users can edit before saving.
+              </p>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7533539846221361153/"
+                class="inline-block text-sm text-indigo-300 underline underline-offset-4 hover:text-white">See the app screenshots on LinkedIn</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Geppetto -->
+        <article class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2 space-y-4">
+              <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Beta-tested project</p>
+              <p class="text-xs font-mono text-gray-400 leading-relaxed">AI agents · Codex · CLI</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">Geppetto — AI Agent Orchestration</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A macOS and Windows desktop app I built with Guilherme Fortuna to assign software development tasks to AI agents and track their progress.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I worked on Windows compatibility, integrated Codex into the orchestrator, and improved task delegation between agents. Beta testers used the app in real projects.
+              </p>
+              <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-indigo-300">
+                <a href="https://geppetto.lenstech.com.br"
+                  class="underline underline-offset-4 hover:text-white">Visit the Geppetto website</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7530928739468177408/"
+                  class="underline underline-offset-4 hover:text-white">Read the LinkedIn post</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- IRIS -->
+        <article class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">In production</p>
+              </div>
+              <p class="text-xs font-mono text-gray-600 mt-2">Angular · Laravel · PostgreSQL</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">IRIS — Risk and Compliance Management</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A platform for state agencies to identify, analyze, and track risks.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I have worked on the project from the start, gathering requirements, structuring modules, and implementing features. I improved risk scenario analysis and the meeting minutes workflow, including support for multiple attachments. IRIS is in production and won <span class="text-gray-200">first place in the 2025 Co-Labora Awards</span>.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- PCM -->
+        <article class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span>
+                <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">In development</p>
+              </div>
+              <p class="text-xs font-mono text-gray-600 mt-2">Laravel · MVC · PostgreSQL</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">PCM — Public Compliance Program</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A system for coordinating municipal activities in the Public Compliance Program and tracking their deliverables.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I gather requirements, structure and build modules, make architecture and technology choices, and turn requirements into engineering tasks. I also mentor developers on the team. I built the foundation for managing activities and program editions, plus access controls that let program mentors track their assigned deliverables.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- SISPAC -->
+        <article class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                <p class="text-xs font-mono text-gray-600 uppercase tracking-wider">In production</p>
+              </div>
+              <p class="text-xs font-mono text-gray-600 mt-2">Angular · Laravel · PostgreSQL</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">SISPAC — Goiás Disciplinary Case Management</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                A production system that supports oversight and disciplinary proceedings for the state of Goiás.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                I gather requirements, structure modules, and implement features. I built a workflow that handles conduct adjustment agreements separately for each respondent and improved validation so users know what needs to be resolved before moving to the next stage.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ STACK ═══════════════════ -->
+  <section id="stack" class="py-24 md:py-32 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-6 reveal">
+
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">04 — Tools</p>
+
+      <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 mb-16">Tools & Technologies</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-10">
+
+        <div>
+          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">Front-end</p>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li class="hover:text-gray-200 transition-colors duration-200">Angular</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">TypeScript</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">React Native</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">Tailwind CSS</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">HTML & CSS</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">JavaScript</li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">Back-end</p>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li class="hover:text-gray-200 transition-colors duration-200">PHP</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">Laravel</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">PostgreSQL</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">SQL</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">REST APIs</li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">Tools</p>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li class="hover:text-gray-200 transition-colors duration-200">Git</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">Docker</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">Jira</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">Scrum</li>
+            <li class="hover:text-gray-200 transition-colors duration-200">VS Code</li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">AI Engineering</p>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Computer vision with YOLO</li>
+            <li>Multimodal AI with Gemini</li>
+            <li>Agent orchestration</li>
+            <li>Claude Code</li>
+            <li>OpenAI Codex</li>
+            <li>ChatGPT</li>
+            <li>Cursor</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTATO ═══════════════════ -->
+  <section id="contato" class="py-24 md:py-32 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-6 reveal">
+
+      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">05 — Contact</p>
+
+      <div class="max-w-xl space-y-8">
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-100 leading-snug">
+          Let’s build<br />something together
+        </h2>
+
+        <p class="text-gray-400 leading-relaxed">
+          Get in touch to discuss AI engineering, full-stack development, or working together in Brazil or internationally.
+        </p>
+
+        <div class="space-y-4 pt-4">
+          <a href="mailto:igorplobo@gmail.com"
+            class="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group">
+            <span class="text-xs font-mono text-gray-600 w-12">email</span>
+            <span class="text-sm link-underline">igorplobo@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/igorplobo/" target="_blank" rel="noopener"
+            class="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group">
+            <span class="text-xs font-mono text-gray-600 w-12">in</span>
+            <span class="text-sm link-underline">LinkedIn</span>
+          </a>
+          <a href="https://github.com/IgorPLobo15" target="_blank" rel="noopener"
+            class="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group">
+            <span class="text-xs font-mono text-gray-600 w-12">gh</span>
+            <span class="text-sm link-underline">GitHub</span>
+          </a>
+          <a href="https://www.instagram.com/igorp_lobo/" target="_blank" rel="noopener"
+            class="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group">
+            <span class="text-xs font-mono text-gray-600 w-12">ig</span>
+            <span class="text-sm link-underline">Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="border-t border-white/5 py-10">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-gray-600 font-mono">© 2026 Igor Pereira Lobo</p>
+      <p class="text-xs text-gray-700 font-mono">Goiânia, GO, Brazil</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

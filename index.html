@@ -4,10 +4,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Igor Pereira Lobo — Desenvolvedor Full Stack Pleno</title>
+  <title>Igor Pereira Lobo — Desenvolvedor Full Stack | AI Engineering</title>
   <meta name="description"
-    content="Desenvolvedor Full Stack Pleno na G4F, com Angular, Laravel e PostgreSQL. Desenvolvimento de sistemas estaduais para a CGE-GO." />
+    content="Portfólio de Igor Pereira Lobo, desenvolvedor full stack na G4F, com experiência em sistemas públicos e projetos de AI Engineering como NutriVision e Geppetto." />
   <meta name="author" content="Igor Pereira Lobo" />
+  <link rel="canonical" href="https://igorplobo15.github.io/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://igorplobo15.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://igorplobo15.github.io/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://igorplobo15.github.io/" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -23,133 +27,9 @@
 
   <!-- Tailwind CSS Play CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            surface: {
-              0: '#000000',
-              1: '#0A0A0A',
-              2: '#121212',
-              3: '#1A1A1A',
-              4: '#222222',
-            },
-            accent: '#6366F1',
-          },
-          animation: {
-            'fade-in': 'fadeIn 0.8s ease-out forwards',
-            'slide-up': 'slideUp 0.6s ease-out forwards',
-            'pulse-dot': 'pulseDot 2s ease-in-out infinite',
-          },
-          keyframes: {
-            fadeIn: {
-              '0%': { opacity: '0' },
-              '100%': { opacity: '1' },
-            },
-            slideUp: {
-              '0%': { opacity: '0', transform: 'translateY(24px)' },
-              '100%': { opacity: '1', transform: 'translateY(0)' },
-            },
-            pulseDot: {
-              '0%, 100%': { opacity: '1' },
-              '50%': { opacity: '0.4' },
-            },
-          },
-        },
-      },
-    }
-  </script>
+  <script src="scripts/portfolio.js" defer></script>
 
-  <style>
-    * {
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* Scroll-triggered fade */
-    .reveal {
-      opacity: 0;
-      transform: translateY(32px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Subtle link underline */
-    .link-underline {
-      position: relative;
-      display: inline-block;
-    }
-
-    .link-underline::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: #6366F1;
-      transition: width 0.3s ease;
-    }
-
-    .link-underline:hover::after {
-      width: 100%;
-    }
-
-    /* Nav blur */
-    .nav-blur {
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-
-    /* Custom scrollbar */
-    ::-webkit-scrollbar {
-      width: 6px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #000;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: #222;
-      border-radius: 3px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background: #333;
-    }
-
-    /* Profile photo */
-    .profile-photo {
-      filter: grayscale(30%) brightness(0.9);
-      transition: filter 0.5s ease, transform 0.5s ease;
-    }
-
-    .profile-photo:hover {
-      filter: grayscale(0%) brightness(1);
-      transform: scale(1.03);
-    }
-
-    /* Mobile menu */
-    .mobile-menu {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s ease;
-    }
-
-    .mobile-menu.open {
-      max-height: 320px;
-    }
-  </style>
+  <link rel="stylesheet" href="css/portfolio.css" />
 </head>
 
 <body class="bg-surface-0 text-gray-300 font-sans selection:bg-accent/20 selection:text-white">
@@ -169,12 +49,20 @@
         <li><a href="#contato" class="hover:text-gray-200 transition-colors duration-200">Contato</a></li>
       </ul>
 
+      <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 text-xs font-mono text-gray-400" aria-label="Idioma">
+          <span lang="pt-BR" aria-current="page" class="text-white">PT</span>
+          <a href="en/" hreflang="en" lang="en" data-language="en" aria-label="English"
+            class="hover:text-white">EN</a>
+        </div>
+
       <!-- Mobile hamburger -->
-      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 group" aria-label="Menu">
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 group" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
         <span class="block w-5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
         <span class="block w-5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
         <span class="block w-3.5 h-px bg-gray-400 group-hover:bg-white transition-colors"></span>
       </button>
+      </div>
     </div>
 
     <!-- Mobile menu -->
@@ -200,20 +88,19 @@
           <!-- Status badge -->
           <div class="flex items-center gap-2.5">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-dot"></span>
-            <span class="text-xs font-mono text-gray-500 uppercase tracking-widest">Disponível para novos
-              desafios</span>
+            <span class="text-xs font-mono text-gray-500 uppercase tracking-widest">Igor Pereira Lobo</span>
           </div>
 
           <!-- Headline -->
           <h1
             class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-gray-100 leading-[1.1] tracking-tight">
-            Full Stack<br />Pleno
+            Full Stack<br />
+            <span class="text-indigo-400">AI Engineering</span>
           </h1>
 
           <!-- Sub-headline -->
           <p class="text-lg md:text-xl text-gray-500 max-w-xl leading-relaxed font-light">
-            Desenvolvedor na G4F, construindo sistemas estaduais para a CGE-GO.
-            Angular, Laravel & PostgreSQL.
+            Desenvolvo sistemas em produção para a CGE-GO na G4F e construo aplicações que integram IA a fluxos reais de trabalho.
           </p>
 
           <!-- CTA -->
@@ -257,18 +144,18 @@
       <div class="grid md:grid-cols-5 gap-12 md:gap-16">
         <div class="md:col-span-3 space-y-6">
           <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 leading-snug">
-            Desenvolvedor Full Stack Pleno com experiência em sistemas web de grande porte.
+            Da engenharia de software à IA aplicada
           </h2>
           <p class="text-gray-400 leading-relaxed">
-            Atuo como <span class="text-gray-200">Desenvolvedor Full Stack Pleno na G4F</span>, em Goiânia — GO, no desenvolvimento e evolução de
-            aplicações estratégicas para a <span class="text-gray-200">Controladoria-Geral do Estado de Goiás
-              (CGE-GO)</span>. Trabalho em sistemas críticos em produção utilizados por múltiplos órgãos da
-            administração pública estadual.
+            Sou formado em <span class="text-gray-200">Ciência da Computação pela Universidade Paulista</span>
+            e atuo como <span class="text-gray-200">Desenvolvedor Full Stack na G4F</span>. Na
+            Controladoria-Geral do Estado de Goiás (CGE-GO), trabalho na evolução de sistemas em produção como IRIS,
+            SISPAC e PCM, do levantamento de requisitos à implementação de interfaces, APIs e bancos de dados.
           </p>
           <p class="text-gray-400 leading-relaxed">
-            Formado em <span class="text-gray-200">Ciência da Computação</span> pela Universidade Paulista (ago 2022 –
-            jun 2026). Participo de decisões técnicas e arquiteturais, com experiência em levantamento de requisitos,
-            modelagem de banco de dados, metodologias ágeis e colaboração em equipes distribuídas.
+            Meu foco em <span class="text-gray-200">AI Engineering</span> parte dessa experiência com software em
+            produção. No Geppetto, trabalhei na integração e na delegação entre agentes. No NutriVision, minha equipe
+            combinou um modelo de detecção de alimentos com o Gemini em um aplicativo para registrar refeições.
           </p>
         </div>
 
@@ -300,7 +187,7 @@
 
       <div class="space-y-0">
 
-        <!-- G4F — Pleno -->
+        <!-- G4F, cargo atual -->
         <div class="group py-10 border-b border-white/5 first:pt-0">
           <div class="grid md:grid-cols-5 gap-4 md:gap-8">
             <div class="md:col-span-2">
@@ -309,14 +196,13 @@
             </div>
             <div class="md:col-span-3 space-y-4">
               <h3 class="text-lg font-medium text-gray-100 group-hover:text-white transition-colors duration-200">
-                Desenvolvedor Full Stack Pleno</h3>
+                Desenvolvedor Full Stack</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Participação ativa em decisões técnicas e arquiteturais para sistemas críticos em produção.
                 Atuação com autonomia técnica, resolução de demandas complexas e suporte a ambientes produtivos.
               </p>
               <p class="text-sm text-gray-400 leading-relaxed">
-                Liderança técnica no PCM (Programa de Compliance Público): levantamento de requisitos, arquitetura e
-                modelagem de banco de dados e organização das tarefas da equipe de desenvolvimento.
+                Levanto requisitos, estruturo módulos e implemento funcionalidades no IRIS, no SISPAC e no PCM. No PCM, também defino a stack, crio demandas técnicas e mentoro desenvolvedores da equipe.
               </p>
               <p class="text-xs font-mono text-gray-600 mt-3">Angular · TypeScript · Laravel · PHP · PostgreSQL ·
                 Tailwind CSS · Scrum · Jira</p>
@@ -324,7 +210,7 @@
           </div>
         </div>
 
-        <!-- G4F — Júnior -->
+        <!-- G4F, período anterior -->
         <div class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-4 md:gap-8">
             <div class="md:col-span-2">
@@ -333,7 +219,7 @@
             </div>
             <div class="md:col-span-3 space-y-4">
               <h3 class="text-lg font-medium text-gray-100 group-hover:text-white transition-colors duration-200">
-                Desenvolvedor Full Stack Júnior</h3>
+                Desenvolvedor Full Stack</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
                 Desenvolvimento e sustentação de sistemas web utilizados por órgãos do Governo de Goiás.
                 Atuação direta no IRIS (Gestão de Riscos e Compliance), implantado em produção e utilizado por
@@ -373,12 +259,71 @@
   <section id="projetos" class="py-24 md:py-32 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 reveal">
 
-      <p class="text-xs font-mono text-gray-600 uppercase tracking-widest mb-12">03 — Projetos</p>
+      <h2 class="text-2xl md:text-3xl font-semibold text-gray-100 mb-12">Projetos</h2>
 
       <div class="space-y-0">
 
-        <!-- IRIS -->
+        <!-- NutriVision -->
         <article class="group py-10 border-b border-white/5 first:pt-0">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2 space-y-4">
+              <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">TCC de Ciência da Computação</p>
+              <p class="text-xs font-mono text-gray-400 leading-relaxed">Python · FastAPI · YOLOv8n · Gemini · React Native</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">AppNutricao / NutriVision</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Aplicativo que desenvolvi em equipe no TCC para facilitar o registro de refeições por foto.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Integrei ao app o detector YOLOv8n, ajustado para 14 classes de alimentos, e implementei o fluxo que
+                leva da captura da foto à revisão dos itens detectados. O Gemini usa a foto e a lista confirmada para
+                gerar estimativas de calorias e macronutrientes que a pessoa pode editar antes de salvar.
+              </p>
+              <p lang="en" class="text-sm text-gray-400 leading-relaxed">
+                Co-built a meal-logging app for my capstone. I integrated a YOLOv8n food detector into the mobile app
+                and built the photo and review flow. Gemini uses the photo and confirmed food labels to generate
+                editable calorie and macronutrient estimates.
+              </p>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7533539846221361153/"
+                class="inline-block text-sm text-indigo-300 underline underline-offset-4 hover:text-white">Ver demonstração em imagens no LinkedIn</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Geppetto -->
+        <article class="group py-10 border-b border-white/5">
+          <div class="grid md:grid-cols-5 gap-6 md:gap-8">
+            <div class="md:col-span-2 space-y-4">
+              <p class="text-xs font-mono text-indigo-400 uppercase tracking-wider">Projeto com beta testers</p>
+              <p class="text-xs font-mono text-gray-400 leading-relaxed">Agentes de IA · Codex · CLI</p>
+            </div>
+            <div class="md:col-span-3 space-y-4">
+              <h3 class="text-xl font-medium text-gray-100">Geppetto — Orquestração de agentes de IA</h3>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Aplicativo desktop para macOS e Windows que desenvolvi com Guilherme Fortuna para distribuir
+                tarefas de desenvolvimento entre agentes de IA e acompanhar sua execução.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Trabalhei na compatibilidade com Windows, integrei o Codex ao orquestrador e evoluí a delegação de
+                tarefas entre agentes. Beta testers usaram o aplicativo em projetos reais.
+              </p>
+              <p lang="en" class="text-sm text-gray-400 leading-relaxed">
+                Co-built a desktop app for AI agent orchestration. I worked on Windows compatibility, integrated
+                Codex, and improved task delegation between agents. Beta testers used the app in real projects.
+              </p>
+              <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-indigo-300">
+                <a href="https://geppetto.lenstech.com.br"
+                  class="underline underline-offset-4 hover:text-white">Visitar site do Geppetto</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7530928739468177408/"
+                  class="underline underline-offset-4 hover:text-white">Ler publicação no LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- IRIS -->
+        <article class="group py-10 border-b border-white/5">
           <div class="grid md:grid-cols-5 gap-6 md:gap-8">
             <div class="md:col-span-2">
               <div class="flex items-center gap-2 mb-2">
@@ -391,12 +336,11 @@
               <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">IRIS —
                 Gestão de Riscos e Compliance</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
-                Sistema estratégico de compliance e gestão de risco utilizado por múltiplos órgãos da administração
-                pública estadual de Goiás. Conquistou o <span class="text-gray-200">1º lugar no Prêmio Co-Labora
-                  2025</span>, promovido pela CGE-GO. Abordagem estruturada para identificação, análise e mitigação de
-                riscos.
+                Sistema da CGE-GO para identificar, analisar e acompanhar riscos nos órgãos estaduais.
               </p>
-
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Participo do desenvolvimento desde o início, do levantamento de requisitos à estruturação de módulos e à implementação. Entreguei melhorias na análise de cenários de risco e no fluxo de atas de reunião, incluindo suporte a múltiplos anexos. O IRIS está em produção e conquistou o <span class="text-gray-200">1º lugar no Prêmio Co-Labora 2025</span>.
+              </p>
             </div>
           </div>
         </article>
@@ -415,8 +359,11 @@
               <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">PCM —
                 Programa de Compliance Público</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
-                Sistema desenvolvido sob liderança técnica, incluindo levantamento de requisitos, definição de
-                arquitetura e modelagem de banco de dados. Implementado em Laravel seguindo o padrão MVC.
+                Sistema para organizar a execução das atividades do Programa de Compliance Público nos municípios
+                e acompanhar suas entregas.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Levanto requisitos, estruturo e implemento módulos, tomo decisões de arquitetura e stack e desdobro requisitos em demandas técnicas. Também mentoro desenvolvedores da equipe. Implementei a base da gestão de atividades e edições e os controles que permitem aos mentores acompanhar suas entregas.
               </p>
             </div>
           </div>
@@ -436,8 +383,11 @@
               <h3 class="text-xl font-medium text-gray-100 group-hover:text-white transition-colors duration-200">SISPAC
                 — Correição do Estado de Goiás</h3>
               <p class="text-sm text-gray-400 leading-relaxed">
-                Sistema consolidado em operação na administração pública estadual, voltado às rotinas de correição.
-                Desenvolvido e mantido com Angular no front-end e Laravel no back-end.
+                Sistema em produção que apoia as rotinas de correição e a tramitação de processos disciplinares
+                no Estado de Goiás.
+              </p>
+              <p class="text-sm text-gray-400 leading-relaxed">
+                Levanto requisitos, estruturo módulos e implemento funcionalidades do sistema. Desenvolvi o fluxo de Termo de Ajustamento de Conduta (TAC) por acusado, com registro do aceite, despacho e arquivamento individual, e evoluí a validação das pendências para avançar entre fases do processo.
               </p>
             </div>
           </div>
@@ -492,15 +442,17 @@
         </div>
 
         <div>
-          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">Quality & Outros</p>
+          <p class="text-xs font-mono text-gray-600 uppercase tracking-wider mb-4">AI Engineering</p>
           <ul class="space-y-2.5 text-sm text-gray-400">
-            <li class="hover:text-gray-200 transition-colors duration-200">Testes Unitários</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">Testes E2E</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">Testes Automatizados</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">WordPress</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">MVC Pattern</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">Arquitetura de software</li>
-            <li class="hover:text-gray-200 transition-colors duration-200">Modelagem de banco de dados</li>
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Visão computacional com YOLO</li>
+            <li>IA multimodal com Gemini</li>
+            <li>Orquestração de agentes</li>
+            <li>Claude Code</li>
+            <li>OpenAI Codex</li>
+            <li>ChatGPT</li>
+            <li>Cursor</li>
           </ul>
         </div>
 
@@ -520,7 +472,7 @@
         </h2>
 
         <p class="text-gray-400 leading-relaxed">
-          Aberto a oportunidades, projetos freelance e colaborações técnicas. Fique à vontade para entrar em contato.
+          Vamos conversar sobre AI Engineering, desenvolvimento full stack ou colaborações com equipes no Brasil e no exterior.
         </p>
 
         <div class="space-y-4 pt-4">
@@ -529,7 +481,7 @@
             <span class="text-xs font-mono text-gray-600 w-12">email</span>
             <span class="text-sm link-underline">igorplobo@gmail.com</span>
           </a>
-          <a href="https://www.linkedin.com/in/igor-pereira-lobo-7273a123a/" target="_blank" rel="noopener"
+          <a href="https://www.linkedin.com/in/igorplobo/" target="_blank" rel="noopener"
             class="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 group">
             <span class="text-xs font-mono text-gray-600 w-12">in</span>
             <span class="text-sm link-underline">LinkedIn</span>
@@ -556,49 +508,6 @@
       <p class="text-xs text-gray-700 font-mono">Goiânia, GO — Brasil</p>
     </div>
   </footer>
-
-  <!-- ═══════════════════ SCRIPTS ═══════════════════ -->
-  <script>
-    // Mobile menu toggle
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-
-    menuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('open');
-    });
-
-    // Close mobile menu on link click
-    document.querySelectorAll('.mobile-link').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-      });
-    });
-
-    // Scroll reveal
-    const revealElements = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1 });
-
-    revealElements.forEach(el => observer.observe(el));
-
-    // Navbar scroll effect
-    const navbar = document.getElementById('navbar');
-    let lastScroll = 0;
-    window.addEventListener('scroll', () => {
-      const currentScroll = window.pageYOffset;
-      if (currentScroll > 80) {
-        navbar.classList.add('bg-surface-0/95');
-      } else {
-        navbar.classList.remove('bg-surface-0/95');
-      }
-      lastScroll = currentScroll;
-    });
-  </script>
 
 </body>
 
